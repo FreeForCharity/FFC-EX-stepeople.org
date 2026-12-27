@@ -20,7 +20,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-stepeople.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-stepeople.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-stepeople.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-stepeople.org/security-acknowledgements
+Canonical: https://stepeople.org/.well-known/security.txt
+Canonical: https://stepeople.org/security.txt
+Policy: https://stepeople.org/vulnerability-disclosure-policy
+Acknowledgments: https://stepeople.org/security-acknowledgements

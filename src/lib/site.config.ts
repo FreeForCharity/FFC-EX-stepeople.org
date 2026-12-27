@@ -212,8 +212,8 @@ export const siteConfig: SiteConfig = {
     'This web address, stepeople.org, was registered for Steps Toward Empowering People in Sawyerville, Alabama.',
   shortDescription:
     'This web address, stepeople.org, was registered for Steps Toward Empowering People in Sawyerville, Alabama.',
-  // The project address until this repository serves the domain itself (public/CNAME).
-  url: 'https://freeforcharity.github.io',
+  // Served at its own domain, named in public/CNAME.
+  url: 'https://stepeople.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['nonprofit', 'charity', 'Steps Toward Empowering People'],
